@@ -1,0 +1,647 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   🎨 DESIGN MODERNE - COLORÉ & ARRONDI
+   ═══════════════════════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inder&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* ═══════════════════════════════════════════════════════════════════════
+   RESET
+   ═══════════════════════════════════════════════════════════════════════ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #2c3e50;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: "Poppins", sans-serif;
+    line-height: 1.2;
+}
+
+p{
+    font-family: "Inder", sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   BARRE DE CONNEXION
+   ═══════════════════════════════════════════════════════════════════════ */
+
+#login-bar {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding: 0.75rem 5%;
+    font-weight: 500;
+}
+
+#login-bar span {
+    margin-right: auto;
+}
+
+#login-bar #close-login-bar {
+    background: transparent;
+    color: #ffffff;
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem;
+    transition: 0.3s ease;
+    cursor: pointer;
+    text-decoration: underline;
+    white-space: nowrap;
+}
+
+#login-bar #close-login-bar:hover {
+    opacity: 0.7;
+}
+
+#login-bar button {
+    background-color: #ffffff;
+    color: #667eea;
+    padding: 0.5rem 1.5rem;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    white-space: nowrap;
+}
+
+#login-bar button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   HEADER
+   ═══════════════════════════════════════════════════════════════════════ */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 8%;
+    background-color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Logo */
+.logo-div {
+    flex: 0 0 auto;
+}
+
+.logo {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 1.75rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+/* Navigation */
+header ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    margin-left: auto;
+    margin-right: 3rem;
+}
+
+header ul li a {
+    color: #2c3e50;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+header ul li a:hover {
+    background-color: #f093fb;
+    color: #ffffff;
+}
+
+/* Bouton */
+.btn-header {
+    flex: 0 0 auto;
+}
+
+.btn {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: #ffffff;
+    padding: 0.75rem 1.75rem;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 15px rgba(240, 147, 251, 0.4);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(240, 147, 251, 0.6);
+}
+
+/* Burger Menu */
+.burger {
+    display: none;
+    font-size: 1.75rem;
+    background: none;
+    color: #2c3e50;
+    cursor: pointer;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   SERVICES
+   ═══════════════════════════════════════════════════════════════════════ */
+
+.services {
+    padding: 4rem 5%;
+    text-align: center;
+}
+
+.services h1 {
+    font-size: 2.5rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 3rem;
+    font-weight: 700;
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 25px;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+}
+
+.card:nth-child(1) {
+    border-top: 4px solid #667eea;
+}
+
+.card:nth-child(2) {
+    border-top: 4px solid #f093fb;
+}
+
+.card:nth-child(3) {
+    border-top: 4px solid #4facfe;
+}
+
+.card h2 {
+    font-size: 1.5rem;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.card p {
+    color: #5a6c7d;
+    margin-bottom: 1.5rem;
+}
+
+.card button {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    color: #ffffff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 20px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 15px rgba(79, 172, 254, 0.4);
+}
+
+.card button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(79, 172, 254, 0.6);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   FOOTER PRO
+   ═══════════════════════════════════════════════════════════════════════ */
+
+.footer {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    color: #ffffff;
+    margin-top: 5rem;
+    border-radius: 30px 30px 0 0;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 3rem;
+    padding: 3rem 6%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.footer-col h3 {
+    font-size: 1.1rem;
+    margin-bottom: 1.25rem;
+    font-weight: 600;
+    color: #4facfe;
+}
+
+.footer-logo {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.footer-desc {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    opacity: 0.8;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 0.75rem;
+}
+
+.footer-col ul li a {
+    color: #ffffff;
+    opacity: 0.8;
+    transition: 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.footer-col ul li a:hover {
+    opacity: 1;
+    color: #4facfe;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+.social-media{
+    gap: 5px;
+    padding: 0.7rem;
+    border-radius: 50%;
+}
+
+.social-media i{
+    font-size: 0.9rem;
+    color: #667eea;
+    transition: 0.3s ease;
+}
+.social-media i:hover{
+    transform : scale(1.5);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   RESPONSIVE PARFAIT
+   ═══════════════════════════════════════════════════════════════════════ */
+
+/* Tablette */
+@media (max-width: 1024px) {
+    body {
+        font-size: 0.95rem;
+    }
+    
+    header {
+        padding: 1.25rem 5%;
+        border-radius: 0 0 15px 15px;
+    }
+    
+    .logo {
+        font-size: 1.6rem;
+    }
+    
+    header ul {
+        gap: 1.5rem;
+    }
+    
+    .services h1 {
+        font-size: 2.2rem;
+    }
+    
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 2.5rem;
+    }
+}
+
+/* Tablette petite */
+@media (max-width: 768px) {
+    body {
+        font-size: 0.9rem;
+    }
+    
+    #login-bar {
+        font-size: 0.85rem;
+        padding: 0.65rem 4%;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+    
+    #login-bar span {
+        flex: 1 1 100%;
+        text-align: center;
+        margin-right: 0;
+    }
+    
+    #login-bar #close-login-bar {
+        font-size: 0.85rem;
+        padding: 0.4rem 0.8rem;
+    }
+    
+    #login-bar button {
+        font-size: 0.85rem;
+        padding: 0.45rem 1rem;
+    }
+    
+    header {
+        padding: 1rem 5%;
+    }
+    
+    .logo {
+        font-size: 1.4rem;
+    }
+    
+    .btn-header {
+        display: none;
+    }
+    
+    header ul {
+        display: none;
+        position: fixed;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background-color: #ffffff;
+        flex-direction: column;
+        padding: 1rem 0;
+        gap: 0;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        border-radius: 0 0 20px 20px;
+        margin: 0;
+    }
+    
+    header ul.active {
+        display: flex;
+    }
+    
+    header ul li {
+        width: 100%;
+        text-align: center;
+    }
+    
+    header ul li a {
+        display: block;
+        padding: 1rem;
+        border-radius: 0;
+    }
+    
+    .burger {
+        display: block;
+    }
+    
+    .services {
+        padding: 3rem 4%;
+    }
+    
+    .services h1 {
+        font-size: 1.9rem;
+    }
+    
+    .cards-container {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .card {
+        border-radius: 20px;
+    }
+    
+    .card h2 {
+        font-size: 1.35rem;
+    }
+    
+    .card p {
+        font-size: 0.9rem;
+    }
+    
+    .footer {
+        border-radius: 25px 25px 0 0;
+    }
+    
+    .footer-container {
+        grid-template-columns: 1fr;
+        padding: 2.5rem 5%;
+        gap: 2rem;
+    }
+    
+    .footer-col h3 {
+        font-size: 1rem;
+    }
+    
+    .footer-col ul li a {
+        font-size: 0.9rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    body {
+        font-size: 0.85rem;
+    }
+    
+    #login-bar {
+        font-size: 0.8rem;
+        padding: 0.6rem 3%;
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+    
+    #login-bar span {
+        text-align: center;
+    }
+    
+    #login-bar #close-login-bar {
+        font-size: 0.8rem;
+        padding: 0.3rem 0.7rem;
+    }
+    
+    #login-bar button {
+        padding: 0.4rem 0.9rem;
+        font-size: 0.8rem;
+        border-radius: 20px;
+    }
+    
+    header {
+        padding: 0.875rem 4%;
+        border-radius: 0 0 12px 12px;
+    }
+    
+    .logo {
+        font-size: 1.25rem;
+    }
+    
+    .burger {
+        font-size: 1.5rem;
+    }
+    
+    header ul {
+        top: 65px;
+        border-radius: 0 0 15px 15px;
+    }
+    
+    .services {
+        padding: 2.5rem 4%;
+    }
+    
+    .services h1 {
+        font-size: 1.65rem;
+        margin-bottom: 2rem;
+    }
+    
+    .card {
+        padding: 1.5rem;
+        border-radius: 18px;
+    }
+    
+    .card h2 {
+        font-size: 1.2rem;
+    }
+    
+    .card p {
+        font-size: 0.85rem;
+        margin-bottom: 1.25rem;
+    }
+    
+    .card button {
+        padding: 0.65rem 1.3rem;
+        font-size: 0.85rem;
+        border-radius: 18px;
+    }
+    
+    .footer {
+        border-radius: 20px 20px 0 0;
+    }
+    
+    .footer-container {
+        padding: 2rem 4%;
+    }
+    
+    .footer-logo {
+        font-size: 1.4rem;
+    }
+    
+    .footer-col h3 {
+        font-size: 0.95rem;
+    }
+    
+    .footer-col ul li a {
+        font-size: 0.85rem;
+    }
+    
+    .footer-desc {
+        font-size: 0.85rem;
+    }
+    
+    .footer-bottom {
+        font-size: 0.8rem;
+        padding: 1.25rem;
+    }
+}
+
+/* Très grand écran */
+@media (min-width: 1400px) {
+    body {
+        font-size: 1.05rem;
+    }
+    
+    header {
+        padding: 1.75rem 10%;
+    }
+    
+    .logo {
+        font-size: 1.9rem;
+    }
+    
+    .services {
+        padding: 5rem 10%;
+    }
+    
+    .services h1 {
+        font-size: 2.8rem;
+    }
+    
+    .cards-container {
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 1400px;
+    }
+    
+    .card h2 {
+        font-size: 1.65rem;
+    }
+    
+    .footer-container {
+        padding: 4rem 10%;
+    }
+    
+    .footer-logo {
+        font-size: 1.9rem;
+    }
+}
